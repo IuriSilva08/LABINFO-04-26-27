@@ -10,33 +10,33 @@
         href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
 </head>
 <body>
-     <div class="container min-vh-100 d-flex align-items-center">
-    <div class="row justify-content-center w-100">
-      <div class="col-12 col-md-3">
-
-        <form>
-          <div class="mb-3">
-            <label for="email" class="form-label">Email</label>
-            <input type="email" class="form-control" id="email">
-          </div>
-
-          <div class="mb-3">
-            <label for="assunto" class="form-label">Assunto</label>
-            <input type="text" class="form-control" id="assunto">
-          </div>
-
-          <div class="mb-3">
-            <label for="mensagem" class="form-label">Mensagem</label>
-            <textarea class="form-control" id="mensagem" rows="4"></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-primary">Enviar</button>
-          <button type="reset" class="btn btn-secondary">Cancelar</button>
-        </form>
-
-      </div>
-    </div>
+   <form class="needs-validation" novalidate>
+  <div class="mb-3">
+    <label for="email" class="form-label">Email</label>
+    <input type="email" class="form-control" id="email" required>
+    <div class="valid-feedback">Email válido</div>
+    <div class="invalid-feedback">Introduza um email válido (ex.: nome@exemplo.com).</div>
   </div>
+
+  <div class="mb-3">
+    <label for="assunto" class="form-label">Assunto</label>
+    <input type="text" class="form-control" id="assunto" required>
+    <div class="valid-feedback">Assunto preenchido</div>
+    <div class="invalid-feedback">O assunto é obrigatório.</div>
+  </div>
+
+  <div class="mb-3">
+    <label for="mensagem" class="form-label">Mensagem</label>
+    <textarea class="form-control" id="mensagem" rows="4" required></textarea>
+    <div class="valid-feedback">Mensagem preenchida</div>
+    <div class="invalid-feedback">A mensagem é obrigatória.</div>
+  </div>
+
+  <button type="submit" class="btn btn-primary">Enviar</button>
+  <button type="reset" class="btn btn-secondary">Cancelar</button>
+</form>
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
